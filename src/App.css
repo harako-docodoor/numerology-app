@@ -1,0 +1,92 @@
+:root { --text: #666; --gold: #806b43; --button: #b89a62; --line: #e5dfd4; --panel: #f8f6f2; }
+.page { min-height: 100vh; background: #fff; }
+.header { height: 85px; padding: 0 72px; display: flex; align-items: center; justify-content: space-between; border-bottom: .75px solid var(--line); }
+.site-title { font-family: 'Noto Serif JP', serif; font-size: 20px; line-height: 1.7; }
+.compatibility-link { font-size: 12px; line-height: 1.7; }
+.main-content { padding: 64px 72px 72px; display: flex; flex-direction: column; gap: 64px; }
+.hero-layout { display: flex; align-items: flex-start; gap: 64px; }
+.hero-intro { width: 536px; flex: 0 0 536px; display: flex; flex-direction: column; gap: 22px; overflow: hidden; }
+.hero-kicker { color: var(--gold); font-size: 12px; line-height: 1.8; }
+.hero-intro h1 { font-family: 'Noto Serif JP', serif; font-size: 38px; line-height: 1.8; letter-spacing: 1.14px; }
+.hero-copy { font-size: 14px; line-height: 1.8; }
+.message-row { display: flex; align-items: center; gap: 24px; }
+.numerology-illustration { position: relative; width: 168px; height: 157.5px; flex: 0 0 168px; }
+.numerology-illustration img { position: absolute; display: block; }
+.orbit-line { top: 14.94%; right: 17.38%; bottom: 16.31%; left: 19.29%; width: 63.33%; height: 68.75%; }
+.crescent { top: 20.31%; right: 20.94%; bottom: 65.47%; left: 69.61%; width: 9.45%; height: 14.22%; }
+.upper-star { top: 19%; right: 50.63%; bottom: 77%; left: 46.25%; width: 3.12%; height: 4%; }
+.right-star { top: 50.33%; right: 20.94%; bottom: 46.33%; left: 76.56%; width: 2.5%; height: 3.34%; }
+.lower-star { top: 75.33%; right: 43.13%; bottom: 21.33%; left: 54.37%; width: 2.5%; height: 3.34%; }
+.olive-sprig { top: 46.33%; right: 61.88%; bottom: 17.33%; left: 20.94%; width: 17.18%; height: 36.34%; }
+.number-message { display: flex; flex-direction: column; gap: 4px; }
+.number-message p { font-family: 'Noto Serif JP', serif; font-size: 15px; line-height: 1.8; }
+.number-message span { color: var(--gold); font-size: 11px; line-height: 1.8; }
+.birth-form { min-width: 0; flex: 1; padding: 32px; display: flex; flex-direction: column; gap: 22px; background: var(--panel); }
+.birth-form h2 { font-family: 'Noto Serif JP', serif; font-size: 23px; line-height: 1.8; }
+.birth-form > p { font-size: 13px; line-height: 1.8; }
+.divider { height: 1px; background: var(--line); }
+.birth-form form { display: flex; flex-direction: column; gap: 18px; }
+.birth-form fieldset { margin: 0; padding: 0; border: 0; }
+.birth-form legend { margin-bottom: 14px; padding: 0; font-size: 13px; line-height: 1.8; }
+.date-selects { display: flex; gap: 8px; }
+.date-selects label { position: relative; min-width: 0; flex: 1; height: 52px; border: .75px solid var(--line); background: #fff; }
+.date-selects select { width: 100%; height: 100%; padding: 0 42px 0 14px; appearance: none; border: 0; outline: 0; color: var(--text); background: transparent; font-size: 14px; }
+.date-selects i { position: absolute; top: 50%; right: 13px; transform: translateY(-50%); font-style: normal; font-size: 14px; pointer-events: none; }
+.example, .privacy { font-size: 11px; line-height: 1.8; }
+.birth-form button { width: 100%; min-height: 52px; padding: 14px; border: .75px solid var(--line); color: #332e25; background: var(--button); font-size: 14px; line-height: 1.7; cursor: pointer; }
+.birth-form button:hover, .birth-form button:focus-visible { filter: brightness(.96); }
+.insights { display: flex; flex-direction: column; gap: 28px; }
+.insights > h2 { font-family: 'Noto Serif JP', serif; font-size: 28px; line-height: 1.8; }
+.insight-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.insight { padding-top: 19px; display: flex; flex-direction: column; gap: 12px; border-top: 1px solid var(--line); }
+.insight-number { color: var(--gold); font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1.35; }
+.insight h3 { font-family: 'Noto Serif JP', serif; font-size: 18px; line-height: 1.8; }
+.insight p { font-size: 13px; line-height: 1.8; }
+.about-numerology { padding: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; background: var(--panel); }
+.about-numerology h2 { font-family: 'Noto Serif JP', serif; font-size: 24px; line-height: 1.8; }
+.about-numerology > div { display: flex; flex-direction: column; gap: 16px; font-size: 13px; line-height: 1.8; }
+.about-numerology a { color: var(--gold); font-size: 12px; }
+.footer { padding: 32px 72px; display: flex; flex-direction: column; gap: 16px; background: var(--panel); font-size: 11px; line-height: 1.7; }
+.footer-title { font-family: 'Noto Serif JP', serif; font-size: 16px; }
+.footer nav, .footer small { display: none; }
+
+/* 診断結果ページ */
+.result-page { padding: 72px; display: flex; flex-direction: column; gap: 64px; }
+.result-hero { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.result-kicker { margin-bottom: 20px; color: var(--gold); font-family: 'Cormorant Garamond', serif; font-size: 13px; letter-spacing: .18em; }
+.life-path-mark { position: relative; width: 176px; height: 176px; margin-bottom: 22px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; }
+.life-path-mark::before { content: ''; position: absolute; inset: 12px; border: 1px dashed #d7c9ae; border-radius: 50%; }
+.life-path-mark::after { content: ''; position: absolute; top: -6px; width: 11px; height: 11px; border: 1px solid var(--button); transform: rotate(45deg); background: #fff; }
+.life-path-mark span { position: relative; font-family: 'Cormorant Garamond', serif; font-size: 86px; line-height: 1; color: var(--gold); }
+.result-birthday { margin-bottom: 10px; font-size: 12px; letter-spacing: .1em; }
+.result-name { margin-bottom: 12px; color: var(--gold); font-size: 13px; letter-spacing: .12em; }
+.result-hero h1 { margin-bottom: 20px; font-family: 'Noto Serif JP', serif; font-size: 32px; line-height: 1.8; letter-spacing: .04em; }
+.result-overview { max-width: 620px; font-size: 14px; line-height: 2; }
+.result-details { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.result-detail { min-height: 226px; padding: 30px; display: grid; grid-template-columns: 55px 1fr; gap: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.result-detail:last-child { grid-column: 1 / -1; }
+.result-detail-number { color: var(--gold); font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1; }
+.result-detail > div { display: flex; flex-direction: column; gap: 14px; }
+.result-detail p { font-size: 14px; line-height: 1.9; }
+.result-detail .result-detail-label { font-family: 'Noto Serif JP', serif; font-size: 19px; line-height: 1.7; }
+.compatible-numbers { color: var(--gold); font-size: 12px !important; letter-spacing: .08em; }
+.result-message { padding: 40px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; background: var(--panel); }
+.result-message-label { color: var(--gold); font-family: 'Cormorant Garamond', serif; font-size: 12px; letter-spacing: .18em; }
+.result-message p:last-child { font-family: 'Noto Serif JP', serif; font-size: 21px; line-height: 1.8; }
+.result-actions { display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; }
+.result-actions button { min-width: 300px; padding: 15px 24px; border: .75px solid var(--line); color: #332e25; background: var(--button); font-size: 14px; cursor: pointer; }
+.result-actions button:hover, .result-actions button:focus-visible { filter: brightness(.96); }
+.result-actions p { font-size: 11px; line-height: 1.8; }
+
+@media (max-width: 800px) {
+  .header { height: 73px; padding: 0 24px; }.site-title { font-size: 17px; }.compatibility-link { font-size: 11px; }
+  .main-content { padding: 40px 24px 48px; gap: 48px; }.hero-layout { flex-direction: column; gap: 32px; }.hero-intro { width: 100%; flex-basis: auto; }.hero-intro h1 { font-size: 32px; line-height: 1.8; letter-spacing: .96px; }.hero-copy { font-size: 13px; }.desktop-break { display: none; }
+  .message-row { gap: 24px; }.numerology-illustration { width: 130px; height: 121.875px; flex-basis: 130px; }
+  .birth-form { width: 100%; padding: 24px; }.birth-form h2 { font-size: 21px; }.birth-form form { gap: 18px; }
+  .insights > h2 { font-size: 23px; }.insight-grid { display: flex; flex-direction: column; gap: 24px; }.insight { padding-top: 12px; }.insight-number { font-size: 36px; }
+  .about-numerology { padding: 24px; display: flex; flex-direction: column; gap: 20px; }.about-numerology h2 { font-size: 20px; }.about-numerology h2 br:first-of-type { display: block; }
+  .footer { padding: 32px 24px; }.footer nav { display: flex; gap: 24px; font-size: 10px; }.footer small { display: block; font-size: 10px; }
+  .result-page { padding: 48px 24px; gap: 48px; }.life-path-mark { width: 150px; height: 150px; }.life-path-mark span { font-size: 72px; }.result-hero h1 { font-size: 25px; }.result-overview { font-size: 13px; text-align: left; }.result-details { display: block; }.result-detail { min-height: 0; padding: 24px 20px; grid-template-columns: 42px 1fr; gap: 12px; border-top: 0; }.result-detail p { font-size: 13px; }.result-detail .result-detail-label { font-size: 18px; }.result-message { padding: 30px 20px; }.result-message p:last-child { font-size: 18px; }.result-actions button { width: 100%; min-width: 0; }
+}
+
+@media (max-width: 380px) { .date-selects select { padding-left: 10px; font-size: 12px; }.date-selects i { right: 8px; font-size: 12px; }.message-row { gap: 14px; } }
